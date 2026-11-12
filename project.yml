@@ -91,6 +91,14 @@ sidebar:
         url: "/configuration-analysis.html"
       - title: 適切に設計されたファイルシステム構成の実装
         url: "/improve-configurations.html"
+      - title: カスタムルール
+        entries:
+        - title: カスタムルールについて
+          url: "/learn-custom-rules.html"
+        - title: カスタムルールを作成する
+          url: "/create-custom-rule.html"
+        - title: カスタムルールの管理
+          url: "/manage-custom-rules.html"
     - title: FSx for ONTAP のコストを追跡および分析する
       url: "/track-costs.html"
     - title: ボリュームの管理
