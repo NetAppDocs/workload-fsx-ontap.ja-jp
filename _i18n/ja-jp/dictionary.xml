@@ -237,7 +237,6 @@
   <block id="14d8aa612c687d8708f6fefc5f554d22" category="list-text">[Storage VMタグの編集]ページで、タグを追加、編集、または削除します。</block>
   <block id="2d1066d1fee53e98224fefca16751fd3" category="paragraph">Storage VMに適用できるタグの最大数は50です。</block>
   <block id="2332ee8494d2f8246a961c95630281a2" category="admonition">ボリュームの自動拡張はiSCSIボリュームではサポートされません。</block>
-  <block id="c966edae1d484c4f3e557d47709e08a1" category="list-text">[基本的な操作]*を選択し、*[ボリュームタグの編集]*を選択します。</block>
   <block id="9724e2d67a8b8dacb5f774fbf0309b44" category="list-text">[Edit volume tags]ページで、タグを追加、編集、削除します。</block>
   <block id="88ba83269635947653a5d84b3d1da8be" category="paragraph">ボリュームに適用できるタグの最大数は50です。</block>
   <block id="fb0d8a1c841cd92afd4cb16ddedaeed5" category="inline-link-macro">クォータ</block>
@@ -649,7 +648,6 @@
   <block id="037fbb0239239f2168489bba99e09b67" category="list-text">* PDFのエクスポート*</block>
   <block id="10acfa1cd5e4b3b5f4da60bba2257672" category="list-text">*電子メールで送信*</block>
   <block id="3902a76bb589f831b404ce1ec9865654" category="list-text">*計算結果を表示*</block>
-  <block id="07834469705cb1cae603dc37fac50539" category="paragraph">Storage Efficiency機能には、重複排除、データ圧縮、データコンパクションが含まれており、FlexVol volumeで最適なスペース削減を実現します。重複排除は、重複するデータブロックを排除します。データ圧縮は、データブロックを圧縮して、必要な物理ストレージの量を削減します。データコンパクションでは、より少ないスペースにより多くのデータが格納され、ストレージ効率が向上します。</block>
   <block id="6949ed855da826654fa3e3a2e2a18279" category="paragraph">ボリュームの作成時にStorage Efficiencyを有効にしなかった場合は、スペースとコストを削減できる可能性がある設定をいつでも有効にすることができます。</block>
   <block id="3561512c31eaec9705db4d98de971d93" category="paragraph">Storage Efficiencyを有効または無効にするかにかかわらず、ボリュームはシンプロビジョニングを使用します。</block>
   <block id="b3f2ba455947e37d7a336d7b339ee3cf" category="list-text">[詳細な操作]*を選択し、*[Storage Efficiency]*を選択します。</block>
@@ -818,15 +816,10 @@
   <block id="40042d0ee93698f3f63a7f8a3f2c9c1f" category="paragraph">手動で実行する場合<block ref="a9cec068297d5b243eecd658574a7cef" category="inline-link-macro-rx"></block>は、ファイルシステムの容量の増加に対応するためにIOPSの割り当てを増やす必要があります。</block>
   <block id="d2a2f0e04d26b7123eb9c705ec13e758" category="list-text">この処理の完了には約30分かかることがあります。</block>
   <block id="1e0df4591e77aee403bcdd8f97b71ee5" category="paragraph">最大転送速度の制限はオプションですが、推奨されます。制限がないと、ネットワークとアプリケーションのパフォーマンスが低下する可能性があります。</block>
-  <block id="64a89a3651290ba9a03fd440b6a0ebf1" category="paragraph">この機能が有効になっている場合は、変更不可の特定のファイル設定（保持ポリシーと期間、自動コミット期間、ボリュームアペンドモードなど）を更新できます。</block>
   <block id="b492e06a3b3ad8340a18b513da6d700b" category="inline-link-macro">ボリューム作成</block>
   <block id="93e46e1a97b77571f38fbf3e149f1774" category="list-text">[Data protection actions]*を選択し、*[Manage immutable files]*を選択します。</block>
-  <block id="ad020fe684b765118a2055b344aee93d" category="list-text">[変更不可ファイルの管理]ページでは、次の項目を更新できます。</block>
-  <block id="41aead073b18e72c83b214fa747bdba7" category="list-text">*保持期間*：*未指定*または*期間指定*を選択します。</block>
-  <block id="bdc86b1b59114d960fddc6510ce5b5aa" category="list-text">*期間の指定*：保持ポリシー、最小期間と最大期間、自動コミット機能、およびボリューム追加モード機能を定義するオプション。次の詳細を入力します。</block>
   <block id="f8acb56e7fdfc40573cdcf902933cf6b" category="list-text">*保持ポリシー*：この期間は、最小保持期間以上、最大保持期間以下である必要があります。</block>
   <block id="5e014a6c33a86633de2b837f04c25093" category="list-text">*最小期間と最大期間*：このボリューム内のファイルを書き換え不可能なWORM状態にコミットする最小期間と最大期間を設定します。</block>
-  <block id="25c4d2e22e431bb231ebfacb000ad26c" category="list-text">* autocommit *：自動コミット期間中に変更されていないファイルをWORM状態に自動的にコミットする機能を有効または無効にします。</block>
   <block id="750bccba0d1370cdcf80e381531ccf20" category="paragraph">ボリュームのエクスポートポリシーの管理では、クライアント仕様、アクセス制御、スーパーユーザアクセス、およびNFSのバージョンを詳細に記述したエクスポートポリシールールを追加します。複数のエクスポートポリシーを追加して優先順位を付けることができます。</block>
   <block id="4867c217eac62c97b182966f57c83e8f" category="doc">Snapshotポリシーを管理します。</block>
   <block id="491d37c735073b9ba15b69c580439021" category="paragraph">FSx for ONTAPファイルシステムでは、ボリュームのSnapshotポリシーの割り当て、変更、削除などのSnapshot管理操作は、Storage VMレベルで管理されます。Snapshotポリシーは、1つのStorage VMまたはすべてのStorage VMで共有できます。</block>
@@ -1543,7 +1536,6 @@
   <block id="52b572ba9057fb19fd2333ef3f707bd0" category="list-text">*FSx for ONTAP* タブで、更新するボリュームがあるファイルシステムのアクション メニューを選択し、*管理* を選択します。</block>
   <block id="dd3ba3038bdde3ca3d4a9a2397052b60" category="list-text">SMB/CIFS 共有の管理ページで、SMB/CIFS 共有のアクション メニューを選択し、*削除*を選択します。</block>
   <block id="0b83e178116e79ce2a76377c2fe4e4ed" category="doc">NetApp Workload Factory でボリュームの不変ファイルを管理する</block>
-  <block id="6dc7abcdf6f4b84a36a87f40f2787a33" category="list-text">*特権削除*: 機能を有効または無効にします。この機能を有効にすると、 SnapLock管理者は有効期限が切れていない WORM ボリュームを削除できるようになります。この機能は、エンタープライズ保持モードでのみサポートされます。</block>
   <block id="3f84e7918b5436d562b6058d69a5e22b" category="summary">NetApp Workload Factory で NFSv3 または NFSv4.1 プロトコル タイプを使用するボリュームの NFS エクスポート ポリシーを管理します。</block>
   <block id="be75a4ee41ef1c041e10be17f5ab5d8f" category="doc">NetApp Workload Factory でボリュームの NFS エクスポート ポリシーを管理する</block>
   <block id="45bad92c0320862bb24bd94703db0a08" category="summary">Workload Factory で FSx for ONTAPボリュームのスナップショット ポリシーを管理します。スナップショット ポリシーは、システムがボリュームのスナップショットを作成する方法を定義します。</block>
@@ -2095,7 +2087,6 @@
   <block id="6b684c41f8808f2d21748ed56ee909d7" category="paragraph">データの信頼性を確保するためには、ソースボリュームのSnapshotポリシーラベルとレプリケーションポリシーラベルが一致している必要があります。</block>
   <block id="2fae32629d4ef4fc6341f1751b405e45" category="section-title">セキュリティ</block>
   <block id="7d7265a6929882bb433fc74e8bee871a" category="paragraph">セキュリティは、リスク評価と軽減戦略を通じて、データ、システム、資産を保護することを重視します。</block>
-  <block id="3c93b584a7552b941c7752fec865d7f1" category="paragraph">NetApp Autonomous Ransomware Protection with AI（ARP/AI）は、ボリュームをランサムウェアの脅威から保護するのに役立ちます。Workload Factory では、すべてのボリュームに対して ARP/AI を有効にすることをお勧めします。</block>
   <block id="17d2a91a4f3c01de4c2f05b2242e49d3" category="section-title">運用の卓越性</block>
   <block id="aae272278ce139a51849ab88adc7d597" category="paragraph">運用上の卓越性とは、最適なアーキテクチャとビジネス価値を提供することに重点を置くものです。</block>
   <block id="a39ae09f8be4327fc176cfeb76a0e366" category="section-title">コスト最適化</block>
@@ -2619,7 +2610,6 @@
   <block id="dcad9d7b64bcc7778ad8c3ce28000b5a" category="list-text"><block ref="74a62493240df6cc0643a248f282a25a" category="inline-link-macro-rx"></block>AWSアカウントで。</block>
   <block id="8215457eb88ef1fb110b79579b908e3d" category="paragraph">ご自身の環境に適用されない構成の分析を無視することができます。これにより、不要なアラートや不正確な最適化結果を回避できます。</block>
   <block id="8817b0c6f0795c52cab62044416eee8a" category="inline-link-macro">カスタムルールについて詳しくはこちらをご覧ください</block>
-  <block id="821af7226458ea25572e88e8ab2026e4" category="paragraph">また、組織の標準および NetApp のベストプラクティスに照らして環境を検証するために、平易な言葉でカスタムルールを作成することもできます。ドライランでルールをテストし、各環境で実行するようにスケジュールを設定します。<block ref="ce039b478eb432b675a03c04866f31ab" category="inline-link-macro-rx"></block>。</block>
   <block id="782a430d789ff1db80e40fbe9c0be819" category="paragraph">適切に設計されたダッシュボードは、ストレージ構成をONTAPのベストプラクティスおよびAWS Well-Architected Frameworkに照らして評価します。この評価では、改善点や修正点も推奨しています。</block>
   <block id="790f31a1565b039a710f1ff6cd60e24a" category="list-text">ボリュームバックアップ</block>
   <block id="ca512a483bb26b1b253abc6b2cc463bd" category="list-text">*Snapshotポリシー*</block>
@@ -2774,10 +2764,8 @@
   <block id="fb60661b6b5261bf2a78af461148b330" category="paragraph">ONTAP LUN のオペレーティングシステム（OS）タイプの値が、I/O アライメントを実現するためにオペレーティングシステムのパーティショニング方式と一致していることを確認してください。設定が正しくない場合、パフォーマンスが低下する可能性があります。</block>
   <block id="6f7eb4df2a69f930a31e0b1e6d41aa1d" category="paragraph">FSx for ONTAP で書き込みエラーを防止し、スペース効率を向上させるために、データベースホストインスタンスで使用される LUN のブロックデバイススペース設定を構成します。この構成は、シンプロビジョニングボリュームに推奨される設定の組み合わせ（スペース リザベーション、スペース割り当て、およびフラクショナルリザーブ）に適用されます。</block>
   <block id="b971cc6cd2b11daebaf9842a9d1e65dd" category="paragraph">データベースインスタンスをホストする FSx for ONTAP ボリュームのシンプロビジョニングを構成します。このアプローチにより、物理的に利用可能な容量よりも多くの論理データを格納できます。</block>
-  <block id="fdc181efad43392a7f4edba311fccf94" category="paragraph">SSDストレージ階層の利用率を削減するために、コールドデータ階層化を有効にしてください。一般的なデータストレージを目的としたすべてのボリュームに階層化ポリシーを適用します。データベースボリュームについては、必要に応じてコールドデータ階層化を有効にしてください。FSx for ONTAPはデータを継続的にスキャンしてコールドデータを検出し、中断することなくキャパシティプール層に移動します。</block>
   <block id="6dbb8a49c1538ebdedcc12468334fb46" category="paragraph">削除されたボリュームに対して手動で作成されたバックアップ、および2週間以上前のバックアップをすべて削除してください。これらのバックアップは自動的に期限切れにならず、SLAや復旧のために不要になった場合でも、コストが増加したり、複雑さが増したりする可能性があります。</block>
   <block id="b5ad1c06d1e3c827001a5d86081f1bdb" category="paragraph">不要になった古いスナップショットや手動で作成したスナップショットは削除してください。削除することでコストを削減し、整理整頓に役立ちます。特に、SLAや復旧ニーズに必要でない場合はなおさらです。</block>
-  <block id="0be251ac51e901583999154779926c3b" category="paragraph">ブロックデバイスが7日間使用されなかった場合は、コスト削減のため、ブロックデバイスのデータをアーカイブするか、使用されていないブロックデバイスを削除してください。</block>
   <block id="058f4c97fb457003efd47bf8dac18f8b" category="paragraph">FlexGroup ボリュームを再バランスして効率を向上させます。スケールアウト後、容量とワークロードのアクティビティがボリューム全体で不均一になる可能性があります。</block>
   <block id="98ee4192cbfc73d968e2c1f61cbdb3dc" category="paragraph">FlexVol ボリュームのバランスを再調整して、効率を向上させます。スケールアウト後、容量とワークロードのアクティビティがボリューム全体で不均一になる場合があります。</block>
   <block id="c2a622b55f06f11550a3499362e678c9" category="list-text">ブロックデバイスを作成するには、リンクを関連付ける必要があります。<block ref="b0d0cfa49a5b8ebda8e687152ec0aadd" category="inline-link-macro-rx"></block>。リンクを関連付けたら、この操作に戻ってください。</block>
@@ -2818,7 +2806,6 @@
   <block id="425d54aecc34adc9d67b19e13a75c382" category="inline-link-macro">リンクを作成して関連付けるか、既存のリンクをファイルシステムに関連付ける</block>
   <block id="547681f58321cc4c4e00242e76349ef0" category="list-text">ボリュームのバランスを確認するには、<block ref="f960ac2e0181c6eb35c54dd47690135b" category="inline-link-macro-rx"></block>。リンクが関連付けられたら、この操作に戻ります。</block>
   <block id="09e86e8ae984e03c55fcfede6e04d924" category="list-text">ボリュームのバランスを再調整するには、<block ref="f960ac2e0181c6eb35c54dd47690135b" category="inline-link-macro-rx"></block>。リンクが関連付けられたら、この操作に戻ります。</block>
-  <block id="2e4be9b0e28ca3065b74b93bd25ca696" category="doc">NetApp Workload Factory でボリューム設定を管理する</block>
   <block id="70db812201935aaccc5a6c48663fbbd9" category="section-title">ボリュームストレージの効率を更新</block>
   <block id="5315e58af0e826259e6ff3250a45d68c" category="paragraph">ボリューム作成後、ストレージ効率設定を更新してください。</block>
   <block id="f2b9c933540bfeebed06160c6e39c4ba" category="list-text"><block ref="f2b9c933540bfeebed06160c6e39c4ba" category="inline-link-macro-rx"></block></block>
@@ -2857,21 +2844,10 @@
   <block id="55ce7397d464ef8e34bfaee401cec48d" category="sidebar">ファイルシステム設定の管理</block>
   <block id="2ee20619a771993544eaaa7e388816d1" category="sidebar">ストレージVMの管理</block>
   <block id="1c388674e0a6805e31fb6d7602029a59" category="sidebar">ストレージVM設定の管理</block>
-  <block id="87251eaee5bfd306ceab7bcacfbf47f6" category="paragraph">NetApp Workload Factoryリンクは、Workload Factoryアカウントと1つ以上のFSx for ONTAPファイルシステムとの間に信頼関係と接続性を確立します。これにより、Amazon FSx for ONTAP APIからは利用できない、ONTAP REST API呼び出しから直接提供される特定のファイルシステム機能を監視および管理できるようになります。</block>
   <block id="1e2cf39904eebcbddae0fe72e0186b8b" category="paragraph">Workload Factory を使い始めるのにリンクは必要ありませんが、場合によっては、Workload Factory のすべての機能とワークロード機能を有効にするためにリンクを作成する必要があります。</block>
   <block id="65050310e57f3790fef3c72eb48d33fe" category="section-title">リンクが有益な理由</block>
-  <block id="8db5475a47ce008ca4a3d502a243007d" category="paragraph">リンクは、NetApp Workload Factory が Amazon FSx for ONTAP API ではネイティブに利用できない操作を実行できるようにするため有益です。リンクは高度な ONTAP 機能と自動化を有効にし、FSx for ONTAP ファイルシステムの管理を強化します。</block>
-  <block id="abca8c391b472ef4e80c6577b5d5eb2a" category="paragraph">リンクを使用するメリットをいくつかご紹介します：</block>
-  <block id="bf5b08a19bccddd5697b54218eb442dd" category="list-text">このリンクにより、NetApp Console が ONTAP コマンドを FSx for ONTAP ファイルシステムに直接送信できるようになり、AWS がネイティブに提供する機能を超える高度な ONTAP 機能を利用できます。</block>
-  <block id="92d3d2d26bd62a6b2959d23585ef12a2" category="list-text">リンクはAWS Lambdaを活用して、イベントに応じてコードを実行します。このサーバーレス方式では、VPC内でインスタンスを実行する必要性がなくなります。</block>
   <block id="87684df341e5a7d9f280a7bdf2048a6e" category="section-title">リンクの仕組み</block>
-  <block id="5abd3a6ae198e27e4c8402463411560f" category="paragraph">リンクはAWS Lambdaを活用しています。Lambdaはイベントに応じてコードを実行し、そのコードに必要なコンピューティングリソースを自動的に管理します。お客様が作成するリンクはお客様のNetAppアカウントの一部であり、AWSアカウントに関連付けられています。</block>
-  <block id="e721a1904dd1a2a54d259deb8d176230" category="paragraph">リンクを作成した後、1つまたは複数のFSx for ONTAPファイルシステムに関連付けることができます。各ファイルシステムは、同じNetAppアカウント内の1つのリンクにのみ関連付けることができます。複数のNetAppアカウントをお持ちの場合、単一のファイルシステムを異なるNetAppアカウントの追加のリンクに関連付けることができます。</block>
-  <block id="0d369015d5a60606bb8b6330f6c1030f" category="paragraph">Workload Factory のストレージワークロードからリンクを作成し、関連付けます。</block>
-  <block id="7869cf138befae7f7af03581af782724" category="paragraph">Workload Factoryの認証情報サービスに保存されている認証情報、またはAWS Secrets Managerに保存されている認証情報を使用して、リンクを認証できます。Workload Factoryは認証モードの変更をサポートしていません。</block>
-  <block id="81fccfd8b7cc4d87c0978527048afe60" category="paragraph">GovCloudアカウントのリンク接続がサポートされています。Workload FactoryはGovCloud認証キーを使用し、GovCloud承認済みのメカニズムを通じて、ONTAP操作のためのFSxへの安全なエージェントレスアクセスを実現します。</block>
   <block id="66096c22a6220952b7aef731ef78c167" category="section-title">費用</block>
-  <block id="2ec62661c871c6dda5bcd49be8cea521" category="paragraph">Lambda が実行する各トランザクションには料金が発生します。Lambda は 2 つのシステム間のプロキシとして機能するため、Lambda がファイルシステム上の ONTAP REST API にリクエストを送信するときと、Workload Factory に応答を返すときに料金が発生します。</block>
   <block id="0ab8cd7f04804af6d53be93ef7bd5345" category="inline-link-macro">AWS Lambdaの使用に関連するコストについて詳しくはこちらをご覧ください。</block>
   <block id="70f0040e444997fbb4beeeae8bd03d34" category="paragraph"><block ref="70f0040e444997fbb4beeeae8bd03d34" category="inline-link-macro-rx"></block></block>
   <block id="8cd69d367e2dbdfca9ec0b55ba13baec" category="section-title">リンクが必要な場合</block>
@@ -2887,9 +2863,6 @@
   <block id="0ff428418a3d64cc69a6ee68906a8959" category="list-text">カスタム保護SLAのためのスナップショットポリシーの作成と管理</block>
   <block id="c92f4938531f7fd55dc831a93892d29a" category="list-text">自動容量管理のためのinode管理機能強化</block>
   <block id="3b5c7e283e0b752d51311178d3fa06f1" category="list-text">柔軟なスケーリングのためのボリュームの自動拡張</block>
-  <block id="6cdde78d80d6fbbd8f3706a9bcac599e" category="list-text">クローン作成と管理により、即座にその場でデータクローンを作成できます。</block>
-  <block id="7cacd07dfdd5c4feadcbf23d19f9972d" category="list-text">ONTAPバージョンなどのONTAPから直接取得した追加メトリクスの表示</block>
-  <block id="f22e542eda471e2702ed07136761fd6c" category="list-text">ストレージVMとクラスタLIFの詳細（ロール、エンドポイント、ノード、IPアドレス、ステータスなど）の表示</block>
   <block id="bf7102668593cd82fd27a66594640387" category="inline-link-macro">FSx for ONTAPファイルシステムへのリンクを接続する</block>
   <block id="f54caf9bcfff2cb7aa30ba073518e7db" category="list-text"><block ref="f54caf9bcfff2cb7aa30ba073518e7db" category="inline-link-macro-rx"></block></block>
   <block id="fa1a08e2a749c9f330c9a8e60cac9cc3" category="inline-link-macro">リンクを管理する</block>
@@ -2962,7 +2935,6 @@
   <block id="4add18b12df10bcbce425a63ffca5e83" category="paragraph">NetApp Workload Factory で FSx for ONTAP ファイルシステムの設定を管理し、ファイルシステムを整理された状態に保ち、セキュリティを確保し、ワークロードに適したサイズを維持します。タグの追加または編集、ONTAP 認証情報の管理、fsxadmin パスワードのリセット、スループット容量の更新はいつでも実行できます。</block>
   <block id="2eb26a1e59d918ccd226f64ee4499fb7" category="paragraph">ファイルシステム概要には、SSDの容量とスループットの使用傾向、AIが生成した上位ワークロードの概要、および拡張可能なファイルシステム構成の詳細が表示されます。</block>
   <block id="e5887c2efb1d1c33ac1d1a94c80a271f" category="section-title">ONTAP クレデンシャルの管理</block>
-  <block id="cb024049d5ea2ff7afa317a6714dc5e2" category="paragraph">FSx for ONTAP ファイルシステムの ONTAP 認証情報を NetApp Workload Factory で管理します。Workload Factory には、プライマリ認証情報と制限付き認証情報の2種類があります。デフォルトでは、ファイルシステムはプライマリ ONTAP 認証情報を使用します。制限付き認証情報は、Ask Me、ルールビルダー、カスタムダッシュボードなどの AI オペレーション（AIOps）にのみ使用されます。必要に応じて制限付き認証情報セットを追加でき、どちらの認証情報セットもいつでも更新できます。</block>
   <block id="8d1d531715a92e9a9357a3f3a1c54f69" category="paragraph">次のタスクを実行できます。</block>
   <block id="fa4aa5fb5750ccbf7f29962d66653d6a" category="list-text">ユーザー名とパスワード、またはシークレット ARN のいずれかを使用して、制限付きクレデンシャルセットを追加するオプションを選択します。</block>
   <block id="1f6972d3f9f44512acd184a7af564248" category="list-text">ユーザー名とパスワード、パスワードのみ、またはシークレット ARN など、既存のクレデンシャルを変更します。</block>
@@ -2976,7 +2948,6 @@
   <block id="3f723254bac88a4b39c3650549be282a" category="section-title">ボリュームワークロードの変更</block>
   <block id="87ab4fb0ad018565836567d164671f73" category="paragraph">ボリュームのワークロードを、想定される使用事例に合わせて更新します。</block>
   <block id="17ec06b9eaa321300fab59fd56971e66" category="list-text">ワークロードを更新するボリュームのアクションメニューを選択します。</block>
-  <block id="ed2541738b61ca0c7584cd62bf74b27d" category="list-text">*高度な操作*を選択し、*ワークロードの変更*を選択します。</block>
   <block id="cd9e2d546766552cd75de00b7717f0cf" category="list-text">「ワークロードの変更」ダイアログで、ボリュームに適したワークロードを選択します。</block>
   <block id="0ecf72bcc13fb55d0aa28c82a90ab6f4" category="paragraph">固有のリソースの場合、Workload Factory は、実際のパフォーマンスティアの使用状況、プロビジョニング済みだが未使用のスペースに割り当てられたパフォーマンスティアコストの比例配分、容量ごとに分配されたパフォーマンス割り当て、および容量プールの使用状況を組み合わせてコストを計算します。Workload Factory は、各コンポーネントにそのディメンションにおける単価を乗算し、その結果を合計して各リソースの総コストを決定します。</block>
   <block id="e291c5603b49506d01779471f77ce7c8" category="paragraph">以下の要件を満たしていることを確認してください。</block>
@@ -2987,7 +2958,6 @@
   <block id="ec39403359b5b677efc5171e16b20cdb" category="paragraph"><block ref="b0d0cfa49a5b8ebda8e687152ec0aadd" category="inline-link-macro-rx"></block>。リンクが関連付けられたら、この操作に戻ります。</block>
   <block id="9a90fd93ba397d5f48de07251acc1808" category="list-text">レイテンシーイベントの構成要素の内訳</block>
   <block id="6d4d9f3d79904b627f6aca8246717bca" category="list-text">*キャッシュボリューム*：キャッシュボリュームを含むソースストレージVMは、切り替えでサポートされません。移行の失敗を防ぐため、切り替え前にONTAP FlexCache関係を削除してください。</block>
-  <block id="084b022f1511ba8dda542f70832d22e4" category="paragraph">NASボリュームが31日間使用されなかった場合は、コスト削減のため、使用されていないNASボリュームをアーカイブまたは削除してください。</block>
   <block id="cbcebbbc53a0dc734d698e345cc9f911" category="summary">NetApp Workload FactoryにおけるFSx for ONTAPファイルシステム、ボリューム、データ保護、レプリケーション、ランサムウェア対策、ブロックストレージに関するよくある質問への回答をご確認ください。</block>
   <block id="f9a4cd4e165d95f6097d6058f8418612" category="doc">NetApp Workload Factory 向け Amazon FSx for NetApp ONTAP のよくある質問</block>
   <block id="d14d5544a341d1a9bc258908f734089f" category="paragraph">NetApp Workload FactoryのAmazon FSx for NetApp ONTAPに関するよくある質問では、FSx for ONTAPファイルシステムとストレージの計画、保護、管理方法に影響を与える概念、動作、制約について説明します。</block>
@@ -3017,7 +2987,6 @@
   <block id="c0b2b9b069c7939799991f9d3d616613" category="inline-link-macro">HAペアを追加する</block>
   <block id="8195e8292fc7b3768df50ac10c7d2d7b" category="paragraph"><block ref="de5bf829a5358aac681b2e7eebaf884a" category="inline-link-macro-rx"></block>。</block>
   <block id="c1c25df001491639d7e888e014b6f293" category="paragraph-title">プライマリと制限付きのONTAPクレデンシャルの違いは何ですか？</block>
-  <block id="119bd10814b18c6c0c529a31fc0f461b" category="paragraph">デフォルトでは、ファイルシステムは、ファイルシステムを管理するための主要な認証情報であるプライマリONTAP認証情報を使用します。制限付き認証情報は、Ask Me、Rule builder、Custom dashboardsなどのAI操作にのみ使用されます。制限付き認証情報を指定していない場合、Workload Factoryはこれらの操作用に読み取り専用のONTAP認証情報を作成します。認証情報の管理にはリンクが必要です。</block>
   <block id="c296e3b831241983b2e24abde7008365" category="paragraph"><block ref="c296e3b831241983b2e24abde7008365" category="inline-link-macro-rx"></block></block>
   <block id="57087519281821fc1d17d5e30777c380" category="section-title">容量と性能</block>
   <block id="b3a9161808f27cc9a6cd00e86ea1e4e0" category="paragraph-title">自動キャパシティ管理はどのように機能するのですか？また、注意すべき点は何ですか？</block>
@@ -3289,11 +3258,8 @@
   <block id="060a56ccfbd9aaaf478d6c32ef40a68c" category="paragraph">FlexGroupボリューム容量のバランス確認には、構成要素の現在のレイアウトの評価が含まれます。ボリュームの容量をリバランスすると、NetApp Workload Factoryは、偶数個の構成要素を持つ新しい構成要素レイアウトを設計し、すべてのHAペアにデータを均等に分散させます。このサービスはリバランス計画を実行し、それによって読み取り / 書き込み処理が改善されます。</block>
   <block id="574713587eaf140dc0962f46a1bb8717" category="list-text">リバランスを行ったボリューム上の既存のスナップショットは部分的なものとなり、ボリュームデータの復元には使用できませんが、リバランス後に取得した新しいスナップショットはボリュームデータの復元に使用できます。</block>
   <block id="7629ffb115c5fb010968b91584235adb" category="paragraph">FSx for ONTAPファイルシステムの1つのノード内で、あるFlexVol volumeと他のFlexVol volumeのバランスを取ることができます。ファイルシステムの各ノードに複数のFlexVol volumeがあり、単一のFlexVol volumeが選択されている場合、そのFlexVol volumeはすべてのFlexVolsを考慮してバランスが取られますが、移動できるのは選択されたボリュームのみです。</block>
-  <block id="289d7f526b2620360ec3a8225eff44c1" category="summary">NetApp Workload Factoryで、FSx for ONTAPボリュームのボリュームワークロードを変更、ボリュームタグを編集、ストレージ効率を更新、および不変ファイル設定を管理します。</block>
-  <block id="2c2e0e41bc65a4d0ede842474cb0f079" category="paragraph">組織のニーズに合わせて、NetApp Workload FactoryでFSx for ONTAPボリューム設定をカスタマイズします。ボリュームのワークロードとタグを設定してリソースを分類したり、ストレージ効率設定を更新してスペースとコストの削減を最適化したり、不変ファイル設定を管理してデータ保持を制御し、不正な変更から保護したりできます。</block>
   <block id="ba6f9ccf967e3f23548f30ca0ff52a0e" category="paragraph">不変ファイルは、<block ref="c2ed7675c4babbb461c62976097c066d" category="inline-link-macro-rx"></block>時にのみ有効にできます。</block>
   <block id="8e3414aa969732768a412e56c4c391ae" category="list-text">*未指定*：デフォルトの最小期間は0年、デフォルトの最大期間は30年です。</block>
-  <block id="67c59fac0ecc7a902fc194915c0bf14a" category="list-text">*ボリューム追加モード*：この機能を有効または無効にします。ボリューム追加モードを有効にすると、WORMファイルに新しいコンテンツを追加できます。</block>
   <block id="9e1079689569db62524b04b9ccafce93" category="summary">AWSパフォーマンスドキュメントへのリンクを含む、NetApp Workload FactoryのFSx for ONTAPファイルシステムのパフォーマンスリファレンス情報を確認します。</block>
   <block id="69530f7b3bdbd4ad588c0c148d8e48b7" category="paragraph">FSx for ONTAPファイルシステムのパフォーマンスを理解するために、<block ref="a572b0e55a3a15b7b3460602e8714ba1" category="inline-link-macro-rx"></block>のドキュメントを確認してください。</block>
   <block id="ebeea727f6d2829701bdab0749b8b789" category="summary">Workload Factory で、FSx for ONTAP ファイルシステムの自動 SSD IOPS プロビジョニングを有効にするか、ユーザーがプロビジョニングした IOPS 値を設定します。</block>
@@ -3414,22 +3380,11 @@
   <block id="8a8cb6e7e1b94c2efc52b7f5d677eb4d" category="paragraph">Workload Factoryでは、ワークロードのタグ付け分類に独自のAmazon Bedrock環境を使用できるようになりました。独自のBedrockエンドポイントと認証情報を提供することで、分類リクエストを独自のBedrock構成を通して実行させることができます。</block>
   <block id="6347309ad07af7266241819bb2af76d1" category="list-text">*ホストをフェイルオーバーノードに接続する*</block>
   <block id="e89cb70f69260bd0359dad1d58cb94de" category="paragraph">Workload Factory は、フェイルオーバー時の接続性を維持し、中断を回避するために、ホストをフェイルオーバーノードに接続することを推奨します。</block>
-  <block id="d8f7d6931c10571f6b09ab824fb1eb68" category="list-text">*SAP HANAスナップショットポリシー*</block>
-  <block id="5430bb473a033ac7ca3cf168ada8eef0" category="paragraph">アクティブなデータベースデータのストレージコストを削減し、パフォーマンスを向上させるには、SAP HANAボリュームのスナップショットポリシーを「None」に設定してください。</block>
-  <block id="bed53786c7f97a0d4610c92e2155c179" category="list-text">*MySQLスナップショットポリシー*</block>
-  <block id="2cfa406a51ef73bbf2e8700e3f414fba" category="paragraph">アクティブなデータベースデータのストレージコストを削減し、パフォーマンスを向上させるには、MySQLボリュームのスナップショットポリシーを「なし」に設定してください。</block>
-  <block id="277b9300260dd55ca64290333450ba59" category="list-text">*PostgreSQLスナップショットポリシー*</block>
-  <block id="2a902e0c93222642481e7829b61f6885" category="paragraph">PostgreSQLボリュームのスナップショットポリシーを「なし」に設定することで、ストレージコストを削減し、アクティブなデータベースデータのパフォーマンスを向上させることができます。</block>
   <block id="f6713ad974e1c45e6ae6f336e05e1acb" category="list-text">*ARP/AIによる複数デバイス検出のギャップ*</block>
   <block id="99585e92af9e1ad2380aa522d6753d7a" category="paragraph">ARP/AIは、ボリュームにブロックデバイスが1つだけ接続されている場合に、完全な保護範囲を提供します。ボリュームに複数のブロックデバイスが接続されている場合、Workload Factoryはブロックデバイスを新しいボリュームに移動し、各ボリュームにブロックデバイスが1つだけ存在するようにします。</block>
-  <block id="94252ec3a780f58314c91e97ef4e34dd" category="list-text">*Kubernetes iSCSIバックエンド向け双方向CHAP*</block>
-  <block id="33abb23bb89c7fd6e6403f57410fd19d" category="paragraph">Trident iSCSIバックエンドには双方向CHAP認証を使用して、iSCSIイニシエータとターゲットが相互に認証されるようにします。これにより、許可されていないホストがストレージVMに対してiSCSIセッションを確立するのを防ぎます。</block>
   <block id="6afaedca049edca8b26b3afcc63112c5" category="list-text">*アプリケーションストレージVMで無効にする<block ref="d51321f13693d09d4a9cbb2758b42d12" prefix=" " category="inline-code"></block>*</block>
   <block id="bfd8d5ee3b60e71cb8f894bb8d7d7f01" category="paragraph">アプリケーションストレージVMで<block ref="d51321f13693d09d4a9cbb2758b42d12" prefix=" " category="inline-code"></block>を無効にして、クライアントがアクセスできないエクスポートを一覧表示できないようにします。</block>
-  <block id="17a183ee5c2a455937989091c69ca48d" category="list-text">*専用のKubernetesストレージVM*</block>
-  <block id="aeb9ac6a931deb0972004e13a0b50cbd" category="paragraph">Kubernetesワークロードには専用のストレージVMを使用してください。Kubernetesのストレージを分離しておくことで、管理が容易になり、ポリシー設定が簡素化され、ストレージ設定の一貫性を確保しやすくなります。</block>
   <block id="dd54a6cc471e0bb15a8807c9b04d608a" category="list-text">*igroup OSをホストOSに一致させる*</block>
-  <block id="9b4b32350b17fe80d09c863ee9493bc1" category="paragraph">I/Oやパフォーマンスの問題を防ぐため、イニシエータグループ（igroup）のオペレーティングシステムをホストのオペレーティングシステムと一致させてください。</block>
   <block id="e2521a2a2f696d450620b08167cf1c24" category="list-text">*クローンのクリーンアップ*</block>
   <block id="25c12f9fc894aee637d81a1bb835e475" category="paragraph">ストレージ使用量を最適化し、コストを削減するために、30日以上前のボリュームクローンはすべて削除してください。</block>
   <block id="01fae763ec208cbe8aba55abc3b09866" category="summary">NetApp Workload Factoryで、FSx for ONTAPファイルシステムリソースのコストを追跡します。</block>
@@ -3446,7 +3401,6 @@
   <block id="1e1ba6e3e89c5c46a8b08f6bb7ca5b1e" category="paragraph">始めるには、ng-CyberVault@netapp.com にメールを送信してください。</block>
   <block id="5a42b43100ba01e0c1d04cf83985f0a6" category="summary">自然言語を使用してカスタムアーキテクチャルールを作成し、NetApp Workload FactoryのFSx for ONTAPに対する組織の標準を適用します。</block>
   <block id="4049afdb7ff78ea7ac28f61f9f797fd8" category="doc">NetApp Workload Factoryでカスタムルールを作成する</block>
-  <block id="5372fe69d86b61601b1f331c4b46a82a" category="paragraph">Workload Factory内のFSx for ONTAPリソースを組織の基準に照らし合わせてチェックするカスタムルールを作成します。各ルールを平易な言葉で記述すると、AIルールビルダーがリクエストを検証済みのルールに変換します。</block>
   <block id="4995e76cedbca110dbb7cefe85e61d77" category="paragraph">ルール設定プロセスでは、各ステップを順を追って案内します：ルールの作成、AIがルールをどのように理解したかの確認、定期的なレビューをスケジュールする前の結果の確認。お客様はプロセス全体を通して主導権を握ることができます。システムはお客様のプロンプトに基づいてルールを提案しますが、お客様が承認するまで何も実行されません。</block>
   <block id="c6cf187b99e57acdf56ff23a5013546b" category="admonition">アカウント管理者がAI機能を無効にしている場合、メッセージが表示され、カスタムルールを作成または編集することはできません。管理者に連絡するか、<block ref="a4efb9d0168cfdc15063741b91ed0040" category="inline-link-macro-rx"></block>。</block>
   <block id="5d9b02c1296ee6f0b859a2db7ccf523b" category="list-text">AWS認証情報を読み取り専用アクセスで設定しました。</block>
@@ -3454,8 +3408,6 @@
   <block id="0e8e25fe832310f010ce2950b2110974" category="list-text">FSx for ONTAP 接続用にリンクまたはエージェントが設定されています。</block>
   <block id="fadf874162a190084750a51220f07180" category="list-text">カスタムルールの作成には、NetApp の Bedrock AI サービスが使用されることを理解しています。</block>
   <block id="536d32f8526dd0faea40f78af4cad034" category="section-title">ルールを作成します。</block>
-  <block id="d50a7101e42fa60ccc6f625b2ce3048e" category="list-text">メニュー<block ref="d1917ed039a7bd34b3d1373e5ffc5ece" category="inline-image-macro-rx" type="image"></block>を選択し、*Well-architected* &gt; *Rule builder*を選択します。</block>
-  <block id="3f87c61ee7c070ec896e14d55b132e25" category="paragraph">ルールビルダーを開くと、カスタムルールを作成するのに役立つサンプルプロンプトが表示されます。「プロンプトをコピー」を選択すると、サンプルプロンプトがAIダイアログのテキストボックスにコピーされます。</block>
   <block id="ab99baf0da39867076eea6e470865275" category="list-text">「ルールを作成」フィールドに、ルールの説明を自然言語で入力してください。以下の点について、できるだけ具体的に説明してください。</block>
   <block id="d8eefaf38d3f8455541df01bc5d6831b" category="list-text">チェックしているリソースの種類（ファイルシステム、ボリューム、またはキャッシュ）。</block>
   <block id="4e86c5f58eeed68b966c1b5f2cf16853" category="list-text">検証しようとしている条件は何ですか？</block>
@@ -3465,7 +3417,6 @@
   <block id="448a77fdd0ab1119d70eda7dfad65fa7" category="list-text"><block ref="9bf5747e0eee12d0fcc488bd415a8bc3" category="inline-image-macro-rx" type="image"></block>を選択します。</block>
   <block id="15fc6fdd1dd9d66889237c7e8a75d290" category="paragraph">AIがあなたの入力内容を分析し、ルール定義を生成します。</block>
   <block id="1c88936123899b4423b51efeb098f008" category="section-title">AIの解釈を確認する</block>
-  <block id="28ea3f4811ef4cb7fc2b7f08d6fce5a7" category="paragraph">ルールビルダーには以下が表示されます：</block>
   <block id="0cd216375fd6782b45d9f84efb6f3e84" category="list-text">解析された解釈</block>
   <block id="9d009657b96c5aad9fa21f1828b73bcf" category="list-text">AIがプロンプトを平易な言葉でどのように理解したか。</block>
   <block id="e35d59c335e26445eed5e3cf4fc88047" category="list-text">ルール定義</block>
@@ -3497,14 +3448,12 @@
   <block id="39a7241c7fb2f38f3a304dc5a7ddd33e" category="list-text">定期的な評価をスケジュールするには、評価頻度を設定し、「スケジュール」を選択してください。このルールは有効になっており、定義されたスケジュールに従って実行されます。</block>
   <block id="9c85906f54c1b8a93d6470f07300ddfa" category="list-text">検証後にスケジュール設定せずに保存するには、*下書きとして保存*を選択してください。ルールは保存されますが、スケジュールされるまでは評価されません。</block>
   <block id="4a5aaf656967e8a439bf519ae6b59880" category="list-text">ルールを削除するには、*削除*を選択します。</block>
-  <block id="a1c63e33653cd43f47951d30d948a4f4" category="paragraph">カスタムルールが作成され、ルールカタログにリストされます。スケジュールを設定した場合、ルールは指定された頻度でFSx for ONTAPリソースをチェックします。後でルールを編集する場合、更新版を保存する前に、システムはチャット、レビュー、承認、検証という同じ手順を案内します。</block>
   <block id="79d32aa7b3e52f3c6db178577378b427" category="inline-link-macro">カスタムルールの管理</block>
   <block id="f571cd95e32f7c421382198bc0dd0eae" category="paragraph"><block ref="f571cd95e32f7c421382198bc0dd0eae" category="inline-link-macro-rx"></block></block>
   <block id="ce245aab753e2723bfd040fed4abf11f" category="summary">NetApp Workload Factory で、NetApp のベストプラクティスとともに組織の標準を適用するための独自のアーキテクチャルールを定義および管理する方法について説明します。</block>
   <block id="7d242f235430b1bf813d847afa9c75af" category="doc">NetApp Workload Factoryのカスタムルールについて</block>
   <block id="311939b9d3db153a7ced12abaf3717a0" category="paragraph">カスタムルールを使用すると、NetApp Workload Factoryのルールカタログで、NetAppのベストプラクティスとともに独自のアーキテクチャ標準を設定、確認、適用できます。</block>
   <block id="3b878279a04dc47d60932cb294d96259" category="section-title">概要</block>
-  <block id="91b90f08c0d07c5aa66b502a1d12c868" category="paragraph">ルールビルダーを使用すると、平易な言葉でカスタムルールを作成できます。これらのルールは、すべてのリソースに対してチェックされます。カスタムルールを使用すると、デフォルトのルールではカバーされない可能性のある、組織の基準、リスク制限、および運用要件を適用できます。</block>
   <block id="48dc51848c127d267cdd7ab1bcd0fe5e" category="inline-link-macro">AI機能の管理について</block>
   <block id="01b363e0fd4d8a4ccc9789787974b41d" category="admonition">アカウント管理者がAI機能を無効にしている場合、新しいルールを作成したり、既存のルールを編集したりすることはできません。既にスケジュールされているルールは、引き続き実行されます。<block ref="0d265466472513eb45c1ef2960b8028d" category="inline-link-macro-rx"></block>。</block>
   <block id="2d5a2d8915799663f0b12f296909b0d7" category="section-title">カスタムルールの仕組み</block>
@@ -3561,9 +3510,7 @@
   <block id="ef517711d9a5dee55f2bb56046d3fd70" category="paragraph"><block ref="385442535e80145b437f6d2ceb94114a" category="inline-link-macro-rx"></block> <block ref="f571cd95e32f7c421382198bc0dd0eae" category="inline-link-macro-rx"></block></block>
   <block id="736345038ae5166988c54000f3a9ef2a" category="summary">NetApp Workload Factoryのルールカタログから、カスタムアーキテクチャルールを表示、編集、一時停止、再開、テスト、削除します。</block>
   <block id="f111cb0bc631b06943464ebbce09ef55" category="doc">NetApp Workload Factoryでのカスタムルールの管理</block>
-  <block id="5a39a30849e6dba110bd13af7cf930b3" category="paragraph">NetApp Workload Factoryのルールカタログを使用すると、すべてのカスタムアーキテクチャルールを一元管理できます。ルールの詳細や結果を確認したり、ルールを編集したり、クイックテストを実行したり、スケジュールされた評価を一時停止または再開したり、不要になったルールを削除したりできます。</block>
   <block id="d8bb2214730133a5475bf68bf933cdeb" category="section-title">ルールカタログを表示する</block>
-  <block id="12dc6c12cd959eea202fab9d01a2ef04" category="paragraph">ルールカタログには、作成したすべてのルール、そのステータス、スケジュール、および最新の結果が表示されます。</block>
   <block id="642657de37325cdd56a85e86e5effce6" category="list-text">「ルールを表示」を選択して、ルールカタログを開きます。</block>
   <block id="5890f83979745a0ed0d6d680fbcc1638" category="section-title">ルール結果を表示する</block>
   <block id="eeed19c5f7da7509abad8a01045710dc" category="paragraph">結果には、ルールに準拠しているリソースと準拠していないリソースが表示されます。</block>
@@ -3585,9 +3532,7 @@
   <block id="023ad31a6b18fc538747a36ab488e65c" category="list-text">ルールがドラフトモードの場合は、*ルールの検証*を選択して、更新されたロジックをテストしてください。</block>
   <block id="44e90941996b011e8407b152cda355df" category="list-text">変更を保存するには、*保存*を選択して現在のルールを置き換えてください。スケジュールを変更した場合は、更新後のスケジュールを保存してください。スケジュールを変更していない場合は、変更はありません。</block>
   <block id="cabf275678b6655f7ec32af7a5e772ec" category="list-text">変更を破棄するには、*変更を破棄*を選択します。ルールは以前のバージョンに戻り、編集モードを終了します。</block>
-  <block id="053ebf33b65f60110cd8e776b413ed79" category="paragraph">ルールを編集している間は、そのルールは*編集中*と表示されます。他のユーザーには引き続き現在のスケジュール済みルールが表示され、変更を保存するまではスケジュールされた実行は通常どおり継続されます。</block>
   <block id="8c5fb02c595607ff2d6a7bffe64be464" category="section-title">ルールを一時停止する</block>
-  <block id="1e68160fbadf5661e25cda25fd14c709" category="paragraph">ルールを一時停止すると、ルールを削除せずに評価を停止できます。一時停止したルールはカタログに残り、いつでも再開できます。</block>
   <block id="ab37000159a2028473bf2d51d2e168df" category="list-text">ルールカタログで、一時停止するルールを選択します。</block>
   <block id="1e9305945880528c5c52639547a0485e" category="list-text">スケジュールされたルールを一時停止するには、*一時停止*を選択し、確認します。ルールは予定通りに実行されなくなります。</block>
   <block id="ef31b72311045c72b3594fe1b8294b61" category="list-text">一時停止したルールを再開するには、*再開*を選択して確認します。ルールは定期的な評価を再開します。</block>
@@ -3597,7 +3542,6 @@
   <block id="a611c28af3d155e736c074bd926dc51b" category="list-text">ルールを完全に削除することを確認してください。</block>
   <block id="f36dd1b2731552458a4d8983a8bec074" category="paragraph">当該ルールはカタログから削除されました。すべての評価履歴は削除されます。</block>
   <block id="ee46de54fef48d3ea00b2c8fc06cb58b" category="section-title">簡単なテストを実行する</block>
-  <block id="bd472ca28321d77d062059272b456804" category="paragraph">次の定期実行を待つことなく、いつでもクイックテストを実行して現在のコンプライアンス状況を確認できます。</block>
   <block id="635b91ded7a74d36fda511d533ef4c52" category="list-text">ルールカタログで、評価したいルールを選択してください。</block>
   <block id="e70327eb26e94002df7dad0a96b24a3d" category="list-text">*検証*を選択します。</block>
   <block id="b4b7ad5dbb1a5d746e0ac8936e3f4798" category="paragraph">システムは、対象となるすべてのリソースをルールロジックに基づいて評価します。</block>
@@ -3606,4 +3550,104 @@
   <block id="cc04bd1e4cca8a5b4e87672f588bf490" category="paragraph"><block ref="cc04bd1e4cca8a5b4e87672f588bf490" category="inline-link-macro-rx"></block></block>
   <block id="2977988f0d0d5b4f141a9dbdc67379ed" category="sidebar">カスタムルール</block>
   <block id="4bd4792ab17b2dfaf1c72610c348727b" category="sidebar">カスタムルールについて</block>
+  <block id="3ccacb3236a6f36f11b2ec0009544b17" category="doc">ストレージVMネームサービスの新しい推奨事項</block>
+  <block id="fbdd6100f23f5a660b5abe28fcb2b09f" category="paragraph">Workload Factory では、適切なアーキテクチャ分析において、ストレージ VM ネーム サービスに関する以下の推奨事項が追加されました：</block>
+  <block id="0c600ff5ff4c2acc3d20b37a757025cf" category="paragraph">*DNSとLDAPサーバの冗長性*：DNSを使用するストレージVMには少なくとも2つのDNSサーバ、LDAPを使用するストレージVMには少なくとも2つのLDAPサーバを推奨します。単一のサーバ障害によって、名前解決、ドメイン認証、またはNFSアクセスがブロックされる可能性があります。</block>
+  <block id="82f9746d20f9c112b999254d96f68c35" category="section-title">新しいボリュームエクスプローラーテーブルの列</block>
+  <block id="429fbe2106af89a7f2c8096eed7d6005" category="paragraph">ボリュームエクスプローラーテーブルには、以下の新しい列が含まれます：</block>
+  <block id="4bfa3a7e5aa20511dfdbd772b20d7cad" category="list-text">*Logical used size*: クライアントがストレージ効率化の削減前に使用済みとして認識するスペースを表示します。この列はデフォルトで表示されます。</block>
+  <block id="1ebe3707797c8e132ba981865e779a06" category="list-text">*ジャンクション パス*：ボリュームのジャンクション パスを示します。</block>
+  <block id="562ed2eb07dc7098a9a961d97d83a937" category="section-title">ボリュームエクスプローラーでマウントポイントを管理する</block>
+  <block id="e40a9c1168edd79e419024c31de53d24" category="paragraph">ボリュームエクスプローラから直接、ストレージVMのネームスペース内でボリュームがマウントされる場所を管理できるようになりました。ボリュームの*Advanced*メニューから*Manage mount points*を選択してストレージVMのネームスペースをツリーとして表示し、ボリュームのマウント、アンマウント、またはマウントポイント（ジャンクション パス）の変更を行います。Workload Factoryは、ボリュームをアンマウントする前に依存関係をチェックします。その下に他のボリュームがマウントされているボリュームはアンマウントできません。また、ボリュームにSMB共有がある場合は警告が表示されます。</block>
+  <block id="371df73a3011005fb40d8d0e7ec39be5" category="inline-link-macro">マウントポイントの管理方法を確認する</block>
+  <block id="e9c12ef8ae4f8c24e9416be6d78f62bb" category="paragraph"><block ref="e9c12ef8ae4f8c24e9416be6d78f62bb" category="inline-link-macro-rx"></block></block>
+  <block id="fc67722d0e110f79ff44ed37368e589c" category="section-title">新しいボリューム用のネストされたジャンクション パス</block>
+  <block id="69fc90af1c9281568bdf45e9799d57d6" category="paragraph">ボリュームを作成する際に、「詳細設定」セクションで、<block ref="6ec7d50bc22104cd5628a14f3ea325a4" prefix=" " category="inline-code"></block>などのネストされたジャンクション パスを入力できるようになりました。</block>
+  <block id="7fbf47e0030156e11689a191784df599" category="inline-link-macro">ボリュームの作成方法を確認する</block>
+  <block id="d2cd4d2c639bea241ac3af863cdff7fe" category="paragraph"><block ref="6ec652dec6839d8a408abb1e14dd53fa" category="inline-link-macro-rx"></block> === カスタムルール カスタムルールは、*Well-architected* &gt; *Custom rules* から利用でき、Well-architected構成からルールを開始し、スケジュールされた実行が完了したときに通知を受け取ることができます。</block>
+  <block id="5faee5c8e33b5f0b156646e83f976d83" category="section-title">適切に設計された構成をカスタムルールとしてカスタマイズする</block>
+  <block id="e8b3baf216c37f243324e1f7db89338e" category="inline-link-macro">適切に設計された構成のカスタマイズの詳細を確認する</block>
+  <block id="4be5fe4be72c28a63c151651aaefe065" category="paragraph">適切に設計された構成からカスタムルールを開始することで、元のベストプラクティスを維持しつつ、独自のしきい値や範囲を適用できます。Workload Factoryは、その設定に基づいて編集可能なプロンプト付きのカスタムルールを開きます。ルールはドラフトとして開始され、その説明にはどの構成に基づいているかが明記されています。<block ref="598048313c684801b257988e6334f527" category="inline-link-macro-rx"></block></block>
+  <block id="4fa9c0bce2f1b45a04656d29fbfbb564" category="section-title">スケジュールされたカスタムルール実行の通知を受け取ります</block>
+  <block id="4d6f8c8df934dbeca93478d52e881ed1" category="inline-link-macro">スケジュールされたカスタムルールの通知の詳細</block>
+  <block id="dd5f224f383f9d68ac079aaa66d54733" category="paragraph">スケジュールされたカスタムルールの通知を有効にすると、Workload Factoryにサインインしなくても結果を取得できます。スケジュールされた実行のたびに通知を受け取るか、実行が失敗または部分的に成功した場合にのみ通知を受け取ることができます。通知は、すでに設定済みのチャネルを通じて送信されます。手動テストでは通知は送信されません。<block ref="c2a6e81c287709afa110081f310adf18" category="inline-link-macro-rx"></block></block>
+  <block id="95045ffa6e46820323dbcbc93418175c" category="paragraph">また、組織の標準やNetAppのベストプラクティスに照らして環境を検証するために、平易な言葉でカスタムルールを作成することもできます。サポートされている適切に設計された構成からルールを開始することも、独自のプロンプトを作成することもできます。ドライランでルールをテストし、環境全体で実行するようにスケジュールを設定します。<block ref="cc04bd1e4cca8a5b4e87672f588bf490" category="inline-link-macro-rx"></block>。</block>
+  <block id="095511f1da4bae0cecb719f36db14c95" category="list-text">*DNSとLDAPサーバの冗長性*</block>
+  <block id="a72cac3a47b2b2d81c7abd8327ab1f47" category="paragraph">DNSを使用するストレージVMには少なくとも2つのDNSサーバを、LDAPを使用するストレージVMには少なくとも2つのLDAPサーバを設定してください。単一のDNSサーバは、名前解決とドメイン認証を阻害する可能性があります。単一のLDAPサーバは、UNIX ID検索の失敗やNFSおよびマルチプロトコルアクセスのブロックを引き起こす可能性があります。</block>
+  <block id="d53c6928d91e05727a68237a23178943" category="list-text">*データベーススナップショットポリシー*</block>
+  <block id="258c750e44ac929e2d433849160bcaa4" category="paragraph">アクティブなデータベースデータのストレージコストを削減し、パフォーマンスを向上させるには、SAP HANA、MySQL、およびPostgreSQLボリュームのスナップショットポリシーを「なし」に設定してください。</block>
+  <block id="f2f8e79bf6ed23f8826bfa2a78ecad5c" category="paragraph">ランサムウェアの脅威からボリュームを保護するために、ボリュームでNetApp AI搭載自律型ランサムウェア対策（ARP/AI）を有効にします。Workload Factoryは、すべてのボリュームでARP/AIを有効にすることを推奨しています。</block>
+  <block id="88ecc4dd4c546de687cd9217d5e7043a" category="paragraph">I/Oの整合性を保ち、パフォーマンスの問題を防止するために、イニシエータグループ（igroup）のOSタイプをホストオペレーティングシステムに一致させてください。</block>
+  <block id="6eff047f2b112eb2738cd183d41bd8cb" category="paragraph">SSDストレージ階層の利用率を削減するために、コールドデータ階層化を有効にします。一般的なデータストレージを目的としたすべてのボリュームに階層化ポリシーを適用します。SAP HANAプライマリボリューム以外のデータベースボリュームについては、必要に応じてコールドデータ階層化を有効にします。FSx for ONTAPは、データを継続的にスキャンしてコールドデータを検出し、中断することなくキャパシティプール階層に移動します。</block>
+  <block id="0bddddc9a5f60ff4f2f717b4410ee962" category="paragraph">ブロックデバイスが7日間使用されなかった場合、コスト削減のため、ブロックデバイスのデータを容量プール層にアーカイブするか、使用されていないブロックデバイスを削除します。</block>
+  <block id="e3cbbd9e3a19a7a63306cf078173c55e" category="paragraph">NASボリュームが31日間使用されなかった場合、コスト削減のため、データを容量プール層にアーカイブするか、使用されていないNASボリュームを削除してください。</block>
+  <block id="30755eed2853f7367fcca5add5ba87f4" category="paragraph">Workload Factory内のFSx for ONTAPリソースを組織の基準に照らしてチェックするカスタムルールを作成します。各ルールを平易な言葉で記述すると、Workload Factoryがそのリクエストを検証済みのルールに変換します。</block>
+  <block id="3b428fb12c8fcf790f776e900ea4e763" category="paragraph">リソースで実行される前にルールを確認できるように、必要なチェックを記述してください。</block>
+  <block id="4cc69dd34e7d4e49e0dfa5d839c03b05" category="list-text">メニュー <block ref="d1917ed039a7bd34b3d1373e5ffc5ece" category="inline-image-macro-rx" type="image"></block> を選択し、次に *Well-architected* &gt; *カスタムルール* を選択します。</block>
+  <block id="281068ca5fe3f31e0714c68d7ab15edf" category="paragraph">カスタムルールを開くと、カスタムルールを作成するのに役立つサンプルプロンプトが表示されます。「プロンプトをコピー」を選択すると、サンプルプロンプトがAIダイアログのテキストボックスにコピーされます。</block>
+  <block id="0109f2f11bde34f5f95d6375af5b565d" category="paragraph">適切に設計された構成からカスタムルールを開いた場合、プロンプトはすでに入力されており、送信されません。続行する前にプロンプトを編集してください。</block>
+  <block id="3d56eda2da1dcba2001b730ff7b47463" category="paragraph">ページには以下が表示されます：</block>
+  <block id="f5dc58df2f32d2523398d378e22c96ea" category="paragraph">カスタムルールが作成され、ルールカタログに表示されます。スケジュールを設定すると、ルールは指定された頻度でFSx for ONTAPリソースをチェックします。適切に設計された構成から開始した場合、ルールの説明には、ルールがその構成に基づいていることが記載されます。元の構成は変更または削除されません。後でルールを編集する場合、更新されたバージョンを保存する前に、システムはチャット、レビュー、承認、検証という同じ手順を案内します。</block>
+  <block id="c0af515ae35df3db2b9bdad62ae754cf" category="paragraph">デフォルトでは、ファイルシステムは、ファイルシステムを管理するための主要な認証情報であるプライマリONTAP認証情報を使用します。制限付き認証情報は、Ask Me、カスタムルール、カスタムダッシュボードなどのAI操作にのみ使用されます。制限付き認証情報を提供していない場合、Workload Factoryはこれらの操作用に読み取り専用のONTAP認証情報を作成します。認証情報の管理にはリンクが必要です。</block>
+  <block id="6548d80fe8acb07c5119f468a30cd2b1" category="section-title">設定をカスタムルールとしてカスタマイズする</block>
+  <block id="65ffa589e19def1b77341b26414218b3" category="paragraph">組織の標準にアーキテクチャチェックを適合させることで、元の推奨事項を引き続き利用できるようにします。</block>
+  <block id="06662f11a4d517ed4c43dff59de4377f" category="paragraph">*ルールとしてカスタマイズ*が利用可能な場合は、その設定からカスタムルールを作成できます。プロンプトは設定から事前に入力されており、送信するまで送信されません。</block>
+  <block id="397312d35d189b1ca8dd9c5e781db1d7" category="list-text">調整したい設定を選択してください。</block>
+  <block id="77cdd33e121f416984cfff47fa017003" category="list-text">*ルールとしてカスタマイズ* が利用可能な場合は、それを選択します。</block>
+  <block id="ce41b5656479e047228c34d4c08a6491" category="paragraph">カスタムルールを開くと、設定に基づいたプロンプトが表示されます。プロンプトは送信されません。プロンプトを編集して、別のリソース、しきい値、またはチェックを使用します。</block>
+  <block id="a0fcf6704fe8fb215938bb9bc5569f71" category="list-text">プロンプトを確認し、ルールを検証し、保存またはスケジュール設定する手順を完了してください。ルールは、スケジュールを設定するまでドラフトのままになります。</block>
+  <block id="385442535e80145b437f6d2ceb94114a" category="paragraph"><block ref="385442535e80145b437f6d2ceb94114a" category="inline-link-macro-rx"></block></block>
+  <block id="cdd8029c485f2576c1ad77aef7b775ac" category="paragraph">元の設定は、適切に設計されたダッシュボード内に保持され、削除されません。ルールの説明には、ルールがこの構成に基づいていることが記載されています。カスタムルールは、お客様の環境のみを読み取ります。推奨事項を適用するには、ダッシュボードの設定を更新してください。</block>
+  <block id="be755af1154fd568af3ecda71d9f19cd" category="paragraph">カスタムルールを使用すると、平易な言葉でチェックを作成できます。これらのルールは、すべてのリソースに対してチェックされます。カスタムルールを使用すると、デフォルトのルールではカバーされない可能性のある、組織の基準、リスク制限、および運用要件を適用できます。サポートされている、適切に設計された構成からカスタムルールを開始できます。元の設定はそのまま維持され、新しいルールはスケジュールされるまで下書きとして扱われます。スケジュールされたルールが終了した際に通知を受け取ることができます。<block ref="f571cd95e32f7c421382198bc0dd0eae" category="inline-link-macro-rx"></block></block>
+  <block id="10c0ca1430e4a23a3776a347bb89c301" category="list-text">適切に設計された構成から作成されたカスタムルールは、その構成を変更したり、無効にしたりすることはありません。</block>
+  <block id="32ea69e1c229fe634c8cd5413fd6dd41" category="paragraph">NetApp Workload Factoryリンクは、Workload Factoryアカウントと1つ以上のFSx for ONTAPファイルシステムとの間に信頼関係と接続性を確立します。リンクを使用すると、Amazon FSx for ONTAP APIでは利用できない特定のファイルシステム機能を、ONTAP REST API呼び出しを通じて直接監視および管理できます。</block>
+  <block id="4a4d678331ad42aa31e86f143928ea2a" category="paragraph">リンクを使用すると、Workload FactoryはAmazon FSx for ONTAP APIを通じてネイティブには利用できない操作を実行できるようになります。リンクにより、高度なONTAP機能と自動化が有効になり、FSx for ONTAPファイルシステムの管理が強化されます。</block>
+  <block id="892b610241e0c4cfc8b948322efa605b" category="paragraph">リンクには次のような利点があります：</block>
+  <block id="a54803826a44578c0f96da6069ba8cf8" category="list-text">リンクを使用すると、NetApp ConsoleからFSx for ONTAPファイルシステムに直接ONTAPコマンドを送信できるようになり、AWSがネイティブに提供する機能を超える高度なONTAP機能が提供されます。</block>
+  <block id="55b0a168e75024b6fbeba5b4ef1ee445" category="list-text">リンクはAWS Lambdaを使用して、イベントに応じてコードを実行します。このサーバーレス方式では、VPC内で実行されるインスタンスへの依存がなくなります。</block>
+  <block id="c9ea7d6d61584d4cb7bdc316ea95efb8" category="paragraph">リンクはAWS Lambdaを使用します。Lambdaはイベントに応じてコードを実行し、そのコードに必要なコンピューティングリソースを自動的に管理します。作成するリンクはNetAppアカウントの一部であり、AWSアカウントに関連付けられています。</block>
+  <block id="0498a4deaac1bfa1a8eca083bb273cb5" category="paragraph">リンクを作成したあと、1つ以上のFSx for ONTAPファイルシステムに関連付けることができます。リンクにすでにファイルシステムが関連付けられている場合でも、複数のファイルシステムを選択して、1回の操作で新規または既存のリンクに関連付けることができます。各ファイルシステムは、同じNetAppアカウント内の1つのリンクにのみ関連付けることができます。複数のNetAppアカウントがある場合、1つのファイルシステムを異なるNetAppアカウントの追加リンクに関連付けることができます。</block>
+  <block id="03a7e3559bc6f60c8edc42fff65f32ae" category="paragraph">Workload Factory の管理メニューにある「リンク」ページから、リンクを作成して関連付けます。</block>
+  <block id="20f2906216b54d7f14a3f0373b175b96" category="paragraph">Workload Factoryの認証情報サービスまたはAWS Secrets Managerに保存されている認証情報を使用して、リンクを認証できます。Workload Factoryは認証モードの変更をサポートしていません。</block>
+  <block id="e85278ee868fc4ed23c0f3d273e30c13" category="paragraph">Workload Factoryは、GovCloudアカウントのリンク接続をサポートしています。Workload FactoryはGovCloud認証キーを使用し、GovCloudで承認されたメカニズムを通じてFSx for ONTAPの操作への安全なエージェントレスアクセスを可能にします。</block>
+  <block id="d87666562d5c54b0e6dd998e6ca8a4b4" category="paragraph">Lambdaが実行する各トランザクションには料金が発生します。LambdaはWorkload Factoryとファイルシステム間のプロキシとして機能するため、Lambdaがファイルシステム上のONTAP REST APIにリクエストを送信する際、およびWorkload Factoryに応答を返す際に課金されます。</block>
+  <block id="bdfe990b60cfde601a5dd9e5f563624a" category="list-text">即座にその場でデータクローンを作成するためのクローン作成と管理</block>
+  <block id="fe7955c813bcb285d155186f5202f3f2" category="list-text">ONTAPバージョンなど、ONTAPから直接取得される追加の指標</block>
+  <block id="8a77fa4e384bb6aadd9db133c6c3d1b4" category="list-text">ストレージVMとクラスタLIFの詳細（役割、エンドポイント、ノード、IPアドレス、ステータスなど）</block>
+  <block id="7b53b959513469f4758fdb298d60031d" category="paragraph">NetApp Workload Factoryのルールカタログでは、すべてのカスタムアーキテクチャルールを一元管理できます。ルールの詳細と結果を確認したり、ルールを編集したり、スケジュールされた実行の通知を有効にしたり、クイックテストを実行したり、スケジュールされた評価を一時停止または再開したり、不要になったルールを削除したりできます。</block>
+  <block id="dc0328108097de375d63033fb6ad9299" category="paragraph">ルールカタログには、作成したすべてのルール、そのステータス、スケジュール、最新の結果、および通知が有効になっているかどうかが表示されます。</block>
+  <block id="a7f39d6a61d28a05a69517eea5d21afa" category="section-title">スケジュールされたカスタムルールの通知を受け取る</block>
+  <block id="8890f52a94249930a08e1261acbcdcd9" category="paragraph">スケジュールされたカスタムルールが完了した際に通知を受け取ることで、ログインせずに結果を確認できます。</block>
+  <block id="e219f1f5b3109521d68cf6df03bd46a7" category="paragraph">通知はデフォルトではオフになっており、ルールごとにオンにする必要があります。スケジュールされた各実行のあとに、Workload Factoryはアカウントにすでに設定されているチャネルを使用して通知を1件送信します。アカウントのどのユーザーでも、通知のオンとオフを切り替えることができます。手動テストでは通知は送信されません。</block>
+  <block id="279d9f1187f318e1ad59faa5af465a27" category="paragraph">ルールがスケジュールに基づいて実行できること、およびアカウントが通知を送信できることを確認してください。</block>
+  <block id="57ec21795cfab00ff87c73b22767762b" category="list-text">この設定は、ルールがスケジュールされている場合のみ変更できます。</block>
+  <block id="3c02a9446ece23038345c900f0bc775a" category="inline-link-macro">Workload Factoryで通知を設定する</block>
+  <block id="28067615cdcb97dd87c0e123b10e3dc6" category="list-text">Workload Factoryの通知サービスが有効になっています。<block ref="22d230f4f7f8e4d1e8284f3bff23ff8f" category="inline-link-macro-rx"></block>。</block>
+  <block id="700b5359baa639c4c843f6dd44c28f93" category="list-text">ルールカタログで、該当するルールを選択します。</block>
+  <block id="32e1b2d68d805112c1234e6706614b38" category="list-text">ルールがスケジュールされていないために「通知を受け取る」が利用できない場合は、ルールをスケジュールしてから再度開いてください。</block>
+  <block id="8a029fee577177f5fbc4ddd6bd0c34dc" category="list-text">通知が設定されていないために「通知を受け取る」が利用できない場合は、アカウントの通知を設定してから、ルールを再度開いてください。</block>
+  <block id="8e908dde0685fe63d1f8f6cf7072015f" category="list-text">*Notify me*をオンにして、すべてのスケジュール実行、または失敗した実行もしくは部分的に成功した実行のみを選択します。</block>
+  <block id="7380189d27cdf2604f8f82438bb46fa8" category="paragraph">ルールを編集している間は、そのルールは*編集中*と表示されます。他のユーザーには引き続き現在のスケジュール済みルールが表示され、変更を保存するまではスケジュールされた実行は通常どおり継続されます。ルールを編集しても、そのルールの通知のオン/オフは切り替わりません。</block>
+  <block id="1905aa6f53ecb5aeb5cf5365cb0d75b6" category="paragraph">ルールを削除せずに評価を停止するには、ルールを一時停止します。一時停止したルールはカタログに残り、いつでも再開できます。ルールを一時停止しても、通知のオン/オフは切り替わりません。</block>
+  <block id="25e4e83ab80d16b8437ac0964a2bf891" category="paragraph">次の定期実行を待つことなく、いつでもクイックテストを実行して現在のコンプライアンス状況を確認できます。クイックテストでは通知は送信されません。</block>
+  <block id="4806727e3496e0c57e2084f24f41da75" category="paragraph">NetApp Workload FactoryでFSx for ONTAPファイルシステムのONTAP認証情報を管理します。Workload Factoryの認証情報には、プライマリと制限付きの2種類があります。デフォルトでは、ファイルシステムはプライマリONTAP認証情報を使用します。制限付き認証情報は、Ask Me、カスタムルール、カスタムダッシュボードなどのAIオペレーション（AIOps）にのみ使用されます。必要に応じて制限付き認証情報セットを追加でき、どちらの認証情報セットもいつでも更新できます。</block>
+  <block id="5de3a26d1928fa2d7566c2b1b6c48dec" category="summary">NetApp Workload Factoryで、FSx for ONTAPボリュームのボリュームワークロードの変更、マウントポイントの管理、ボリュームタグの編集、ストレージ効率の更新、および不変ファイル設定の管理を行います。</block>
+  <block id="7b087eeecae864e2c9d9d93db2a48db0" category="doc">NetApp Workload FactoryでのFSx for ONTAPボリューム設定の管理</block>
+  <block id="4b2b58ee39226862707af9b9e7a481de" category="paragraph">組織のニーズに合わせて、NetApp Workload FactoryでFSx for ONTAPのボリューム設定をカスタマイズします。ボリュームのワークロードとタグを設定してリソースを分類したり、ストレージ効率化設定を更新してスペースとコストの削減を最適化したり、マウントポイント（ジャンクション パス）を管理してボリュームのマウント場所を制御したり、不変ファイル設定を管理してデータ保持を制御し、不正な変更から保護したりできます。</block>
+  <block id="b66bce0291b5350e67b733af8e8dfeea" category="list-text">*高度な操作*を選択し、次に*ワークロードの変更*を選択します。</block>
+  <block id="ec2af5efe7b0693062973380659bfb01" category="section-title">マウントポイント（ジャンクション パス）を管理する</block>
+  <block id="3b8aace37fda8495ba1d97e86b4933b8" category="paragraph">ストレージVMのネームスペース内でボリュームがマウントされる場所を管理します。Workload Factoryは、ボリュームをアンマウントする前に依存関係をチェックします。配下に他のボリュームがマウントされているボリュームはアンマウントできません。また、ボリュームにSMB共有がある場合は警告が表示されます。</block>
+  <block id="7e207070dba32bc2d9db91d9a3decdb5" category="list-text">マウントポイントを管理するボリュームのアクションメニューを選択してください。</block>
+  <block id="21babbf03bfdb4d3555d622a4a317326" category="list-text">*高度な操作*を選択し、次に*マウントポイントの管理*を選択します。</block>
+  <block id="869ef23c31ab0b150a1fbe65bb87f9af" category="list-text">「マウントポイントの管理」ページで、ボリュームのマウント、アンマウント、またはマウントポイント（ジャンクション パス）の変更を行います。</block>
+  <block id="254644a810bbe7a3fb027082524206ee" category="list-text">「基本操作」を選択し、「ボリュームタグの編集」を選択します。</block>
+  <block id="d7e929397f13e43caeab387a1498a691" category="paragraph">ストレージ効率化機能には、重複排除、データ圧縮、データコンパクションが含まれており、FlexVol volumeで最適なスペース削減を実現します。重複排除は、重複するデータブロックを削除します。データ圧縮は、データブロックを圧縮して、必要な物理ストレージ容量を削減します。データコンパクションは、より少ないスペースにより多くのデータを格納して、ストレージ効率を向上させます。</block>
+  <block id="10ec8702d6349905e781244561a65beb" category="paragraph">ボリュームで不変ファイル機能が有効になっている場合、保持ポリシーと期間、自動コミット期間、ボリューム追加モードなどの設定を更新できます。</block>
+  <block id="bcfbe24418aa1748995a29c2c1e3d3a4" category="list-text">「変更不可能なファイルの管理」ページで、以下の項目を更新してください：</block>
+  <block id="23528654d11ac6810e0b45a50ee6ccdb" category="list-text">*保持期間*：*指定なし* または *期間を指定* を選択します。</block>
+  <block id="10800b7f5af598341a73b31f9c89b023" category="list-text">*期間を指定*：保持ポリシー、最小期間と最大期間、自動コミット機能、およびボリューム追加モード機能を定義します。以下の詳細情報を指定してください：</block>
+  <block id="3fff6881c6375df52a3382a1c28d3c27" category="list-text">*自動コミット*：自動コミット期間中に変更されていないファイルを自動的にWORMにコミットする機能を有効または無効にします。</block>
+  <block id="b96145a118f5f22d5671016368e91049" category="list-text">*特権削除*：この機能を有効または無効にします。この機能を有効にすると、SnapLock管理者が有効期限切れでないWORMボリュームを削除できるようになります。この機能は、エンタープライズ保持モードでのみサポートされています。</block>
+  <block id="984d3b6784a4e9d6d1595f3476df9311" category="list-text">*ボリューム追加モード*：この機能を有効または無効にします。ボリューム追加モードを有効にすると、WORMファイルに新しいコンテンツを追加できます。</block>
+  <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">2026年11月26日</block>
 </blocks>
