@@ -2073,7 +2073,6 @@
   <block id="ffd9fc00ab43b8283346c6266e00d684" category="paragraph">適切に設計された分析では、構成をフレームワークの次の柱に分類します：_信頼性_、_セキュリティ_、_運用効率_、_コスト最適化_、および_パフォーマンス効率_。</block>
   <block id="820b8f74ad843d1574106ec4cadfc07e" category="section-title">信頼性</block>
   <block id="32293fdcb7dff0798e6d06da4b108ce6" category="paragraph">信頼性とは、障害が発生した場合でも、ワークロードが意図された機能を正確かつ一貫して実行することを保証するものです。</block>
-  <block id="3bacc0d1986b203b432f61110667b3d7" category="paragraph">ボリュームのバックアップは、データ保持とコンプライアンスのニーズをサポートするのに役立ちます。ボリュームバックアップを使用して、データの自動バックアップと保持を設定します。</block>
   <block id="b34347ddf6e48f7eb5aee09d6f7b92a6" category="list-text">*リージョン間レプリケーション*</block>
   <block id="6b684c41f8808f2d21748ed56ee909d7" category="paragraph">データの信頼性を確保するためには、ソースボリュームのSnapshotポリシーラベルとレプリケーションポリシーラベルが一致している必要があります。</block>
   <block id="2fae32629d4ef4fc6341f1751b405e45" category="section-title">セキュリティ</block>
@@ -2748,7 +2747,6 @@
   <block id="8feb6c8d13e912657481adbe0cafebb3" category="paragraph">Workload Factory は、継続的な評価と推奨事項、および修復策を組み合わせることで、大規模なストレージ、データベース、および VMware 環境にベストプラクティスを適用します。自動化された修正機能は、人的ミスを減らし、均一な管理を確保し、ワークロードインフラストラクチャ全体でパフォーマンスと信頼性を維持します。</block>
   <block id="fb7e951a08ddce4b83498e18f05a36da" category="paragraph"><block ref="b0d0cfa49a5b8ebda8e687152ec0aadd" category="inline-link-macro-rx"></block>。</block>
   <block id="72a389467e8e4db775c5a741c5559e79" category="paragraph"><block ref="582f3532371a870cf4bd6406f93d26de" category="inline-link-macro-rx"></block>。</block>
-  <block id="790f3394151f1512273bc61b08727dec" category="paragraph">潜在的なアプリケーションの読み取り / 書き込みへの影響を防ぐために、ボリュームの使用率を80%未満に抑えてください。容量は手動で増やすか、ボリュームの自動拡張を使用して増やすことができます。</block>
   <block id="8c4934da22211f5267b48cfff0082296" category="paragraph">最適なパフォーマンスを得るには、ワークロードに最適なキャッシュ関係書き込みモードを設定してください。ライトアラウンドモードは、小さなファイルを扱う読み込み中心のワークロードにおいて優れたパフォーマンスを発揮する一方、ライトバックモードは、大きなファイルを扱う書き込み中心のワークロードにおいて優れたパフォーマンスを発揮します。</block>
   <block id="2755592dcb98e0fc2a75e14798e12e68" category="paragraph">キャッシュボリュームの自動サイズ変更とスクラビングを有効にして、最適なサイズを維持し、キャッシュをホットデータに集中させることで、最高の効率を実現します。</block>
   <block id="f40bf749154ab4415270dadb6eb98096" category="paragraph">ホストから見える容量レポートを有効にすることで、ボリュームレベルでのストレージ使用状況をより詳細に把握できます。</block>
@@ -2756,7 +2754,6 @@
   <block id="6f7eb4df2a69f930a31e0b1e6d41aa1d" category="paragraph">FSx for ONTAP で書き込みエラーを防止し、スペース効率を向上させるために、データベースホストインスタンスで使用される LUN のブロックデバイススペース設定を構成します。この構成は、シンプロビジョニングボリュームに推奨される設定の組み合わせ（スペース リザベーション、スペース割り当て、およびフラクショナルリザーブ）に適用されます。</block>
   <block id="b971cc6cd2b11daebaf9842a9d1e65dd" category="paragraph">データベースインスタンスをホストする FSx for ONTAP ボリュームのシンプロビジョニングを構成します。このアプローチにより、物理的に利用可能な容量よりも多くの論理データを格納できます。</block>
   <block id="6dbb8a49c1538ebdedcc12468334fb46" category="paragraph">削除されたボリュームに対して手動で作成されたバックアップ、および2週間以上前のバックアップをすべて削除してください。これらのバックアップは自動的に期限切れにならず、SLAや復旧のために不要になった場合でも、コストが増加したり、複雑さが増したりする可能性があります。</block>
-  <block id="b5ad1c06d1e3c827001a5d86081f1bdb" category="paragraph">不要になった古いスナップショットや手動で作成したスナップショットは削除してください。削除することでコストを削減し、整理整頓に役立ちます。特に、SLAや復旧ニーズに必要でない場合はなおさらです。</block>
   <block id="058f4c97fb457003efd47bf8dac18f8b" category="paragraph">FlexGroup ボリュームを再バランスして効率を向上させます。スケールアウト後、容量とワークロードのアクティビティがボリューム全体で不均一になる可能性があります。</block>
   <block id="98ee4192cbfc73d968e2c1f61cbdb3dc" category="paragraph">FlexVol ボリュームのバランスを再調整して、効率を向上させます。スケールアウト後、容量とワークロードのアクティビティがボリューム全体で不均一になる場合があります。</block>
   <block id="c2a622b55f06f11550a3499362e678c9" category="list-text">ブロックデバイスを作成するには、リンクを関連付ける必要があります。<block ref="b0d0cfa49a5b8ebda8e687152ec0aadd" category="inline-link-macro-rx"></block>。リンクを関連付けたら、この操作に戻ってください。</block>
@@ -2915,7 +2912,6 @@
   <block id="686258893afc7cbc33af9d0c32b54312" category="paragraph">Workload Factoryは、サポートされているクラウドストレージ環境におけるワークロードを毎日分析します。この分析により、優れたアーキテクチャのステータス、インサイト、および推奨事項が提供されます。</block>
   <block id="d7ee1f6067100032c0f40e0241fe9a6e" category="paragraph">日々の分析が完了すると、デプロイメントのWell-architectedダッシュボードに、構成が「最適化済み」または「最適化されていない」として表示されます。設定に関する問題はカテゴリ別に整理されており、推奨事項も併せて掲載されています。Workload Factoryは一部の問題を自動的に修正できます。手動での対応が必要な問題については、Workload Factoryが推奨される変更を実施するための詳細な手順を提供します。</block>
   <block id="f967a65feeea9a5eb224969af17f10c0" category="admonition">現在、NetApp Workload Factoryはすべての構成に対してワークロード固有の推奨事項を提供していません。ワークロードのニーズに合わせて設定を調整してください。</block>
-  <block id="b5ca8aeb1728c55a82632de4d573b0d2" category="paragraph">データベース環境では、NetApp SnapCenter のアプリケーション整合性スナップショットを使用して、特定の時点におけるボリュームデータの正確で信頼性の高いスナップショットを取得します。これにより、アプリケーションをスムーズに動作させ、データを保護することができます。SnapCenter はバックアップを容易にし、データの迅速かつ正確な復元を支援することで、ダウンタイムを削減し、最も重要なワークロードを保護します。</block>
   <block id="e2119ef621c437914ee4e29d6fb63c5a" category="list-text">AWS MGN の設定</block>
   <block id="21f27afbe2e059e4ff2e37035ed04387" category="paragraph">AWS MGN で使用する前に、必要な AWS Transform MGN （MGN）接続設定と API 認証設定を使用して FSx for ONTAP ファイルシステムを設定してください。</block>
   <block id="bed459e6df93ff6f9fe5d1a77eb803e3" category="paragraph">過剰なSSD容量は、不必要なコスト増につながります。SSDの容量を減らしつつ、20%の空き容量バッファを維持します。この操作には数時間から数日かかる場合があり、その間は他のファイルシステム操作はサポートされません。</block>
@@ -3567,10 +3563,7 @@
   <block id="a72cac3a47b2b2d81c7abd8327ab1f47" category="paragraph">DNSを使用するストレージVMには少なくとも2つのDNSサーバを、LDAPを使用するストレージVMには少なくとも2つのLDAPサーバを設定してください。単一のDNSサーバは、名前解決とドメイン認証を阻害する可能性があります。単一のLDAPサーバは、UNIX ID検索の失敗やNFSおよびマルチプロトコルアクセスのブロックを引き起こす可能性があります。</block>
   <block id="d53c6928d91e05727a68237a23178943" category="list-text">*データベーススナップショットポリシー*</block>
   <block id="258c750e44ac929e2d433849160bcaa4" category="paragraph">アクティブなデータベースデータのストレージコストを削減し、パフォーマンスを向上させるには、SAP HANA、MySQL、およびPostgreSQLボリュームのスナップショットポリシーを「なし」に設定してください。</block>
-  <block id="f2f8e79bf6ed23f8826bfa2a78ecad5c" category="paragraph">ランサムウェアの脅威からボリュームを保護するために、ボリュームでNetApp AI搭載自律型ランサムウェア対策（ARP/AI）を有効にします。Workload Factoryは、すべてのボリュームでARP/AIを有効にすることを推奨しています。</block>
   <block id="88ecc4dd4c546de687cd9217d5e7043a" category="paragraph">I/Oの整合性を保ち、パフォーマンスの問題を防止するために、イニシエータグループ（igroup）のOSタイプをホストオペレーティングシステムに一致させてください。</block>
-  <block id="0bddddc9a5f60ff4f2f717b4410ee962" category="paragraph">ブロックデバイスが7日間使用されなかった場合、コスト削減のため、ブロックデバイスのデータを容量プール層にアーカイブするか、使用されていないブロックデバイスを削除します。</block>
-  <block id="e3cbbd9e3a19a7a63306cf078173c55e" category="paragraph">NASボリュームが31日間使用されなかった場合、コスト削減のため、データを容量プール層にアーカイブするか、使用されていないNASボリュームを削除してください。</block>
   <block id="30755eed2853f7367fcca5add5ba87f4" category="paragraph">Workload Factory内のFSx for ONTAPリソースを組織の基準に照らしてチェックするカスタムルールを作成します。各ルールを平易な言葉で記述すると、Workload Factoryがそのリクエストを検証済みのルールに変換します。</block>
   <block id="3b428fb12c8fcf790f776e900ea4e763" category="paragraph">リソースで実行される前にルールを確認できるように、必要なチェックを記述してください。</block>
   <block id="4cc69dd34e7d4e49e0dfa5d839c03b05" category="list-text">メニュー <block ref="d1917ed039a7bd34b3d1373e5ffc5ece" category="inline-image-macro-rx" type="image"></block> を選択し、次に *Well-architected* &gt; *カスタムルール* を選択します。</block>
@@ -3674,4 +3667,39 @@
   <block id="8e4dacfb945c258df13bc60bbad7d217" category="paragraph"><block ref="8e4dacfb945c258df13bc60bbad7d217" category="inline-link-macro-rx"></block></block>
   <block id="6b3b85bac79cd3ffd392164ad22c434d" category="paragraph">SSDストレージ階層の利用率を削減するために、コールドデータ階層化を有効にします。一般的なデータストレージを目的としたすべてのボリュームに階層化ポリシーを適用します。SAP HANAプライマリボリューム以外のデータベースボリュームについては、必要に応じてコールドデータ階層化を有効にします。アクティブなデータベースデータがハイパフォーマンスストレージに維持されるように、SAP HANAのデータ、ログ、共有ボリュームには「None」階層化ポリシーを使用します。FSx for ONTAPは、継続的にデータをスキャンしてコールドデータを検出し、無停止でキャパシティプール階層に移動します。</block>
   <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">2026年11月27日</block>
+  <block id="bd44cd9765969503ae9e7cba442ef57a" category="paragraph">一元管理された自動バックアップおよび保持戦略を実装するには、FSx for ONTAPバックアップを使用してボリュームをバックアップします。これにより、データ保持およびコンプライアンスのニーズに対応します。</block>
+  <block id="fe76b84307ab401a94c085daf29d2b48" category="paragraph">データベース環境では、NetApp SnapCenterでアプリケーション整合性スナップショットを使用して、特定の時点におけるボリュームデータの正確で信頼性の高いスナップショットを取得します。これにより、アプリケーションをスムーズに動作させ、データを保護することができます。SnapCenterは、バックアップを容易にし、データの迅速かつ正確な復元を支援することで、ダウンタイムを削減し、最も重要なワークロードを保護します。SAP HANA用SnapCenterプラグインまたはSAP HANAデータスナップショットを利用して、アプリケーション整合性スナップショットでSAP HANAデータボリュームを保護します。</block>
+  <block id="71221204af18fb469d7174f96adb6d13" category="list-text">*単一のアベイラビリティゾーンでの展開*</block>
+  <block id="887a8f9cf3ffb3653885eda92ecd40ac" category="paragraph">SAP HANAのデータボリュームとログボリュームを、シングルAZファイルシステム上に配置します。アベイラビリティゾーンの展開は、ボリュームを保持するファイルシステムで設定されます。</block>
+  <block id="aa29a11fabd29f2d8895ee0a7237c73d" category="list-text">*ボリューム数*</block>
+  <block id="38f4da416d8f8c37502c225e70313371" category="paragraph">ファイルシステムがボリューム数の上限に達する前に、ファイルシステム上のボリューム数を減らすか、ボリュームの追加を停止してください。Kubernetesは、制限に達すると新しい永続ボリュームを作成できなくなります。</block>
+  <block id="519c97fa33914bdf8c3496a573968772" category="paragraph">ボリュームをランサムウェアの脅威から保護するために、ボリュームでNetApp AI搭載自律型ランサムウェア対策（ARP/AI）を有効にします。この推奨事項は、SAP HANAのデータおよびログボリュームには適用されません。これらには独自の推奨事項があります。</block>
+  <block id="540103a10a3fce4c520c5e9970c8a9c4" category="list-text">*SAP HANA向けランサムウェア対策*</block>
+  <block id="0be765a8a4c30d85165b5da6a1a9286e" category="paragraph">SAP HANAのデータボリュームとログボリュームでARP/AIを無効にし、SnapCenterの改ざん防止スナップショットで保護します。ARP/AIはオンのままにできます<block ref="b61595b5b7b716bd6b8bd21e4fa4a3bf" prefix=" " category="inline-code"></block>。</block>
+  <block id="94252ec3a780f58314c91e97ef4e34dd" category="list-text">*Kubernetes iSCSIバックエンド向け双方向CHAP*</block>
+  <block id="33abb23bb89c7fd6e6403f57410fd19d" category="paragraph">Trident iSCSIバックエンドには双方向CHAP認証を使用して、iSCSIイニシエータとターゲットが相互に認証されるようにします。これにより、許可されていないホストがストレージVMに対してiSCSIセッションを確立するのを防ぎます。</block>
+  <block id="074ce34f8784833eb1e01d98e7de1c2b" category="paragraph">アプリケーションの読み取り / 書き込みに影響が及ぶのを防ぐため、ボリュームの使用率は80%未満に維持してください。容量は手動で増やすか、ボリュームの自動拡張を使用して増やすことができます。Kubernetes永続ボリュームのバックエンドとなるボリュームの場合は、ストレージ上のボリュームのサイズを変更する代わりに、PVCを拡張するか、Tridentの自動拡張ポリシーを使用してください。</block>
+  <block id="17a183ee5c2a455937989091c69ca48d" category="list-text">*専用のKubernetesストレージVM*</block>
+  <block id="aeb9ac6a931deb0972004e13a0b50cbd" category="paragraph">Kubernetesワークロードには専用のストレージVMを使用してください。Kubernetesのストレージを分離しておくことで、管理が容易になり、ポリシー設定が簡素化され、ストレージ設定の一貫性を確保しやすくなります。</block>
+  <block id="cda666ef2738f6e75ec1b0e964091188" category="list-text">*Kubernetesの永続ボリュームにTridentを使用する*</block>
+  <block id="debd05973f44f19e6ad84f55058a3e18" category="paragraph">NetApp Trident を使用して Kubernetes の永続ボリュームをプロビジョニングし、Kubernetes がボリュームのライフサイクル全体を管理できるようにします。</block>
+  <block id="59fd0586032d5d68046bcd8d7caa7feb" category="list-text">*SAP HANA専用ストレージVM*</block>
+  <block id="9d1397f303ac3d515c34009b1796e078" category="paragraph">SAP HANA専用のストレージVMを使用することで、HANAのI/Oを他のワークロードから分離できます。</block>
+  <block id="0c5ec324f5cb864697701416eb2c1e54" category="paragraph">不要になった古いスナップショットや手動で作成したスナップショットを削除します。スナップショットを削除すると、特にSLAやリカバリの要件で必要とされていない場合、コストを削減し、煩雑さを軽減できます。Kubernetesボリュームスナップショットの場合は、Kubernetesとストレージの同期を維持するために、KubernetesでVolumeSnapshotを削除します。</block>
+  <block id="1d0895216c8bf1d2b9c8f633c0743de6" category="paragraph">ブロックデバイスが7日間使用されなかった場合、コスト削減のため、ブロックデバイスのデータを容量プール層にアーカイブするか、使用されていないブロックデバイスを削除します。Kubernetesの永続ボリュームのバックエンドとなるブロックデバイスの場合は、データをアーカイブするか、Kubernetesで永続ボリュームを削除してください。</block>
+  <block id="e4a168105f8ff7efd6344ffb2a77c8a2" category="paragraph">NASボリュームが31日間使用されなかった場合は、コストを削減するために、データを容量プール階層にアーカイブするか、未使用のNASボリュームを削除してください。Kubernetesの永続ボリュームのバックエンドとなるボリュームについては、データをアーカイブするか、Kubernetesで永続ボリュームを削除してください。</block>
+  <block id="83cbcf4b80e044aa5f2a8c6b4a5b812f" category="list-text">*Tridentプロビジョニングモデル*</block>
+  <block id="b5f2a23fcf195059c5ea19f95799b169" category="paragraph">大規模なKubernetes環境では、Trident NAS Economyプロビジョニングを使用して、ストレージ効率を向上させ、ボリューム管理のオーバーヘッドを削減します。</block>
+  <block id="8610132d5e8d6249e21706d2115a1923" category="list-text">*Kubernetes永続ボリュームのQoSポリシー*</block>
+  <block id="b00f41a69bca5004a73630e9fd4100c3" category="paragraph">Kubernetesの永続ボリュームにはQoSポリシーを使用することで、特定のワークロードがストレージを過剰に消費することを防ぎ、アプリケーションのパフォーマンスを安定させることができます。</block>
+  <block id="10a144e6ea158b01230784c745de1800" category="list-text">*NFS TCPの最大転送サイズ*</block>
+  <block id="f9215a79b921b60e4a32253c45b4a3b4" category="paragraph">SAP HANAを提供するストレージVMで、NFS TCPの最大転送サイズを<block ref="4a1d32eb84d870d67d7c850ddfb7beb8" prefix=" " category="inline-code"></block>に設定します。</block>
+  <block id="b721e046da11b1a5f243add548f9dd16" category="list-text">*データボリュームとログボリューム用に別々のストレージVMを用意する*</block>
+  <block id="57da2fd0ea18d53ccff86181aae0b1a7" category="paragraph">SAP HANAのデータボリュームとログボリュームを、別々のストレージVMから提供します。追加料金は一切かかりません。</block>
+  <block id="0edf3007cdeace1ff1ce09f736b1fe97" category="list-text">*ボリュームスタイル*</block>
+  <block id="cc88c67b0d189586eeedd9d720602be2" category="paragraph">SAP HANAのデータ、ログ、および共有には、FlexVolボリュームを使用します。</block>
+  <block id="008318c562613ec9cb726f8a329c3188" category="list-text">*専用ボリューム*</block>
+  <block id="e189c333962545340642fba6bd3149c2" category="paragraph">SAP HANAのデータ、ログ、および共有用に別のボリュームを作成します。<block ref="07f171ac303b8ba0315395f16787cbcd" prefix=" " category="inline-code"></block>と<block ref="e0f3b24325a23b181dd85df97e9bff05" prefix=" " category="inline-code"></block>には、それぞれ専用のボリュームが必要です。<block ref="b61595b5b7b716bd6b8bd21e4fa4a3bf" prefix=" " category="inline-code"></block>と<block ref="ff0c9bc404603e49b1b7a997946668c1" prefix=" " category="inline-code"></block>はボリュームを共有できます。</block>
+  <block id="5dfa35dc1dc2cbd9769017d0250a31d9" category="list-text">*サブネット配置*</block>
+  <block id="cbb311b75b82ef4c8b96d795258fbed1" category="paragraph">SAP HANAを実行するEC2インスタンスを、ボリュームを保持するファイルシステムと同じサブネット（ファイルシステムの優先サブネット）にデプロイします。</block>
 </blocks>
